@@ -1,0 +1,189 @@
+{
+    "userId": "suresh@aa",
+    "profile": {
+        "name": "Suresh Iyer",
+        "age": 52,
+        "occupation": "Bank Manager",
+        "annualIncome": 1800000,
+        "city": "Chennai"
+    },
+    "FI": [
+        {
+            "fipId": "SBI-FIP",
+            "fiType": "DEPOSIT",
+            "data": {
+                "linkRefNumber": "SBI-SAV-003",
+                "maskedAccNumber": "XXXX7890",
+                "profile": {
+                    "holders": [
+                        {
+                            "name": "Suresh Iyer",
+                            "dob": "1973-11-10",
+                            "mobile": "9445678901",
+                            "pan": "ATYPI4567L"
+                        }
+                    ]
+                },
+                "summary": {
+                    "currentBalance": 450000,
+                    "currency": "INR",
+                    "type": "SAVINGS",
+                    "branch": "Chennai - T Nagar",
+                    "ifscCode": "SBIN0005678",
+                    "status": "ACTIVE"
+                },
+                "transactions": [
+                    {
+                        "txnId": "TXN001",
+                        "type": "CREDIT",
+                        "mode": "NEFT",
+                        "amount": 150000,
+                        "currentBalance": 450000,
+                        "transactionTimestamp": "2025-01-01T10:00:00+05:30",
+                        "narration": "SALARY JAN 2025 - SBI",
+                        "category": "SALARY"
+                    },
+                    {
+                        "txnId": "TXN002",
+                        "type": "DEBIT",
+                        "mode": "AUTO_DEBIT",
+                        "amount": 25000,
+                        "currentBalance": 425000,
+                        "transactionTimestamp": "2025-01-05T09:00:00+05:30",
+                        "narration": "NPS CONTRIBUTION",
+                        "category": "INVESTMENT"
+                    },
+                    {
+                        "txnId": "TXN003",
+                        "type": "DEBIT",
+                        "mode": "AUTO_DEBIT",
+                        "amount": 15000,
+                        "currentBalance": 410000,
+                        "transactionTimestamp": "2025-01-05T09:00:00+05:30",
+                        "narration": "PPF CONTRIBUTION",
+                        "category": "INVESTMENT"
+                    },
+                    {
+                        "txnId": "TXN004",
+                        "type": "DEBIT",
+                        "mode": "UPI",
+                        "amount": 8000,
+                        "currentBalance": 402000,
+                        "transactionTimestamp": "2025-01-06T12:00:00+05:30",
+                        "narration": "MEDICAL EXPENSES - PARENTS",
+                        "category": "MEDICAL"
+                    },
+                    {
+                        "txnId": "TXN005",
+                        "type": "DEBIT",
+                        "mode": "UPI",
+                        "amount": 3500,
+                        "currentBalance": 398500,
+                        "transactionTimestamp": "2025-01-07T18:00:00+05:30",
+                        "narration": "GROCERIES - BIGBASKET",
+                        "category": "GROCERIES"
+                    },
+                    {
+                        "txnId": "TXN006",
+                        "type": "DEBIT",
+                        "mode": "AUTO_DEBIT",
+                        "amount": 35000,
+                        "currentBalance": 363500,
+                        "transactionTimestamp": "2025-01-10T00:00:00+05:30",
+                        "narration": "HEALTH INSURANCE PREMIUM",
+                        "category": "INSURANCE"
+                    }
+                ]
+            }
+        },
+        {
+            "fipId": "CAMS-FIP",
+            "fiType": "MUTUAL_FUNDS",
+            "data": {
+                "linkRefNumber": "MF-SURESH-001",
+                "maskedAccNumber": "XXXX2345",
+                "profile": {
+                    "holders": [
+                        {
+                            "name": "Suresh Iyer",
+                            "pan": "ATYPI4567L"
+                        }
+                    ]
+                },
+                "summary": {
+                    "investmentValue": 2500000,
+                    "currentValue": 3200000,
+                    "totalGain": 700000,
+                    "totalGainPercent": 28.0
+                },
+                "holdings": [
+                    {
+                        "schemeName": "HDFC Balanced Advantage Fund - Direct",
+                        "amc": "HDFC Mutual Fund",
+                        "folioNo": "1122334455",
+                        "units": 5000,
+                        "nav": 320.50,
+                        "currentValue": 1602500,
+                        "investedValue": 1200000,
+                        "gain": 402500,
+                        "gainPercent": 33.54,
+                        "schemeType": "HYBRID",
+                        "schemeCategory": "BALANCED_ADVANTAGE"
+                    },
+                    {
+                        "schemeName": "SBI Magnum Gilt Fund - Direct",
+                        "amc": "SBI Mutual Fund",
+                        "folioNo": "5566778899",
+                        "units": 25000,
+                        "nav": 63.90,
+                        "currentValue": 1597500,
+                        "investedValue": 1300000,
+                        "gain": 297500,
+                        "gainPercent": 22.88,
+                        "schemeType": "DEBT",
+                        "schemeCategory": "GILT"
+                    }
+                ]
+            }
+        },
+        {
+            "fipId": "MULTIPLE",
+            "fiType": "INSURANCE_POLICIES",
+            "data": {
+                "linkRefNumber": "INS-SURESH-001",
+                "maskedAccNumber": "XXXX6789",
+                "profile": {
+                    "holders": [
+                        {
+                            "name": "Suresh Iyer",
+                            "nominee": "Lakshmi Iyer (Wife)"
+                        }
+                    ]
+                },
+                "policies": [
+                    {
+                        "policyName": "LIC Jeevan Umang",
+                        "policyNumber": "LIC789012345",
+                        "policyType": "WHOLE_LIFE",
+                        "sumAssured": 2500000,
+                        "premiumAmount": 75000,
+                        "premiumFrequency": "YEARLY",
+                        "policyStartDate": "2010-01-01",
+                        "status": "ACTIVE"
+                    },
+                    {
+                        "policyName": "Star Health Senior Citizen",
+                        "policyNumber": "HEALTH123456",
+                        "policyType": "HEALTH",
+                        "sumAssured": 1000000,
+                        "premiumAmount": 35000,
+                        "premiumFrequency": "YEARLY",
+                        "policyStartDate": "2024-01-01",
+                        "policyEndDate": "2025-01-01",
+                        "status": "ACTIVE"
+                    }
+                ]
+            }
+        }
+    ]
+}

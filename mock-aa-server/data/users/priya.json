@@ -1,0 +1,239 @@
+{
+    "userId": "priya@aa",
+    "profile": {
+        "name": "Priya Sharma",
+        "age": 27,
+        "occupation": "Software Engineer",
+        "annualIncome": 1200000,
+        "city": "Mumbai"
+    },
+    "FI": [
+        {
+            "fipId": "HDFC-FIP",
+            "fiType": "DEPOSIT",
+            "data": {
+                "linkRefNumber": "HDFC-SAV-001",
+                "maskedAccNumber": "XXXX1234",
+                "profile": {
+                    "holders": [
+                        {
+                            "name": "Priya Sharma",
+                            "dob": "1998-05-15",
+                            "mobile": "9876543210",
+                            "email": "priya.sharma@email.com",
+                            "pan": "ABCPS1234K"
+                        }
+                    ]
+                },
+                "summary": {
+                    "currentBalance": 125000,
+                    "currency": "INR",
+                    "type": "SAVINGS",
+                    "branch": "Mumbai - Andheri",
+                    "ifscCode": "HDFC0001234",
+                    "openingDate": "2020-03-15",
+                    "status": "ACTIVE"
+                },
+                "transactions": [
+                    {
+                        "txnId": "TXN001",
+                        "type": "CREDIT",
+                        "mode": "NEFT",
+                        "amount": 100000,
+                        "currentBalance": 125000,
+                        "transactionTimestamp": "2025-01-01T10:30:00+05:30",
+                        "narration": "SALARY JAN 2025 - TECHCORP",
+                        "category": "SALARY"
+                    },
+                    {
+                        "txnId": "TXN002",
+                        "type": "DEBIT",
+                        "mode": "UPI",
+                        "amount": 2500,
+                        "currentBalance": 122500,
+                        "transactionTimestamp": "2025-01-02T19:45:00+05:30",
+                        "narration": "SWIGGY ORDER",
+                        "category": "FOOD_DELIVERY"
+                    },
+                    {
+                        "txnId": "TXN003",
+                        "type": "DEBIT",
+                        "mode": "UPI",
+                        "amount": 15000,
+                        "currentBalance": 107500,
+                        "transactionTimestamp": "2025-01-03T12:00:00+05:30",
+                        "narration": "RENT TRANSFER TO LANDLORD",
+                        "category": "RENT"
+                    },
+                    {
+                        "txnId": "TXN004",
+                        "type": "DEBIT",
+                        "mode": "AUTO_DEBIT",
+                        "amount": 5000,
+                        "currentBalance": 102500,
+                        "transactionTimestamp": "2025-01-05T09:00:00+05:30",
+                        "narration": "SIP - AXIS BLUECHIP FUND",
+                        "category": "INVESTMENT"
+                    },
+                    {
+                        "txnId": "TXN005",
+                        "type": "DEBIT",
+                        "mode": "UPI",
+                        "amount": 1800,
+                        "currentBalance": 100700,
+                        "transactionTimestamp": "2025-01-06T20:30:00+05:30",
+                        "narration": "ZOMATO ORDER",
+                        "category": "FOOD_DELIVERY"
+                    },
+                    {
+                        "txnId": "TXN006",
+                        "type": "DEBIT",
+                        "mode": "CARD",
+                        "amount": 3500,
+                        "currentBalance": 97200,
+                        "transactionTimestamp": "2025-01-07T15:00:00+05:30",
+                        "narration": "AMAZON SHOPPING",
+                        "category": "SHOPPING"
+                    },
+                    {
+                        "txnId": "TXN007",
+                        "type": "DEBIT",
+                        "mode": "UPI",
+                        "amount": 800,
+                        "currentBalance": 96400,
+                        "transactionTimestamp": "2025-01-08T08:00:00+05:30",
+                        "narration": "UBER RIDE",
+                        "category": "TRANSPORT"
+                    },
+                    {
+                        "txnId": "TXN008",
+                        "type": "DEBIT",
+                        "mode": "UPI",
+                        "amount": 450,
+                        "currentBalance": 95950,
+                        "transactionTimestamp": "2025-01-09T07:30:00+05:30",
+                        "narration": "STARBUCKS",
+                        "category": "FOOD_DELIVERY"
+                    },
+                    {
+                        "txnId": "TXN009",
+                        "type": "DEBIT",
+                        "mode": "AUTO_DEBIT",
+                        "amount": 499,
+                        "currentBalance": 95451,
+                        "transactionTimestamp": "2025-01-10T00:00:00+05:30",
+                        "narration": "NETFLIX SUBSCRIPTION",
+                        "category": "SUBSCRIPTION"
+                    },
+                    {
+                        "txnId": "TXN010",
+                        "type": "DEBIT",
+                        "mode": "UPI",
+                        "amount": 2200,
+                        "currentBalance": 93251,
+                        "transactionTimestamp": "2025-01-10T21:00:00+05:30",
+                        "narration": "DOMINOS PIZZA",
+                        "category": "FOOD_DELIVERY"
+                    }
+                ]
+            }
+        },
+        {
+            "fipId": "CAMS-FIP",
+            "fiType": "MUTUAL_FUNDS",
+            "data": {
+                "linkRefNumber": "MF-PRIYA-001",
+                "maskedAccNumber": "XXXX5678",
+                "profile": {
+                    "holders": [
+                        {
+                            "name": "Priya Sharma",
+                            "pan": "ABCPS1234K",
+                            "email": "priya.sharma@email.com"
+                        }
+                    ]
+                },
+                "summary": {
+                    "investmentValue": 150000,
+                    "currentValue": 172500,
+                    "totalGain": 22500,
+                    "totalGainPercent": 15.0
+                },
+                "holdings": [
+                    {
+                        "schemeName": "Axis Bluechip Fund - Direct Growth",
+                        "amc": "Axis Mutual Fund",
+                        "schemeCode": "AXIS-BC-DG",
+                        "folioNo": "1234567890",
+                        "units": 150.25,
+                        "nav": 52.50,
+                        "currentValue": 78881.25,
+                        "investedValue": 70000,
+                        "gain": 8881.25,
+                        "gainPercent": 12.69,
+                        "schemeType": "EQUITY",
+                        "schemeCategory": "LARGE_CAP"
+                    },
+                    {
+                        "schemeName": "HDFC Mid-Cap Opportunities - Direct Growth",
+                        "amc": "HDFC Mutual Fund",
+                        "schemeCode": "HDFC-MCO-DG",
+                        "folioNo": "9876543210",
+                        "units": 85.50,
+                        "nav": 109.50,
+                        "currentValue": 93618.75,
+                        "investedValue": 80000,
+                        "gain": 13618.75,
+                        "gainPercent": 17.02,
+                        "schemeType": "EQUITY",
+                        "schemeCategory": "MID_CAP"
+                    }
+                ]
+            }
+        },
+        {
+            "fipId": "ICICI-INS-FIP",
+            "fiType": "INSURANCE_POLICIES",
+            "data": {
+                "linkRefNumber": "INS-PRIYA-001",
+                "maskedAccNumber": "XXXX9012",
+                "profile": {
+                    "holders": [
+                        {
+                            "name": "Priya Sharma",
+                            "dob": "1998-05-15",
+                            "pan": "ABCPS1234K",
+                            "nominee": "Rajesh Sharma (Father)"
+                        }
+                    ]
+                },
+                "policies": [
+                    {
+                        "policyName": "ICICI Pru iProtect Smart",
+                        "policyNumber": "POL123456789",
+                        "policyType": "TERM_LIFE",
+                        "sumAssured": 5000000,
+                        "coverAmount": 5000000,
+                        "premiumAmount": 8500,
+                        "premiumFrequency": "YEARLY",
+                        "policyStartDate": "2023-06-15",
+                        "policyEndDate": "2058-06-15",
+                        "status": "ACTIVE"
+                    },
+                    {
+                        "policyName": "Star Health Insurance",
+                        "policyNumber": "HEALTH987654",
+                        "policyType": "HEALTH",
+                        "sumAssured": 500000,
+                        "coverAmount": 500000,
+                        "premiumAmount": 12000,
+                        "premiumFrequency": "YEARLY",
+                        "policyStartDate": "2024-01-01",
+                        "policyEndDate": "2025-01-01",
+                        "status": "ACTIVE"
+                    }
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,165 @@
+{
+    "userId": "ramesh@aa",
+    "profile": {
+        "name": "Ramesh Gupta",
+        "age": 42,
+        "occupation": "Kirana Store Owner",
+        "annualIncome": 800000,
+        "city": "Indore"
+    },
+    "FI": [
+        {
+            "fipId": "SBI-FIP",
+            "fiType": "DEPOSIT",
+            "data": {
+                "linkRefNumber": "SBI-CUR-001",
+                "maskedAccNumber": "XXXX4567",
+                "profile": {
+                    "holders": [
+                        {
+                            "name": "Ramesh Gupta",
+                            "dob": "1983-08-20",
+                            "mobile": "9123456780",
+                            "pan": "BGHPG5678K"
+                        }
+                    ]
+                },
+                "summary": {
+                    "currentBalance": 85000,
+                    "currency": "INR",
+                    "type": "CURRENT",
+                    "branch": "Indore - Vijay Nagar",
+                    "ifscCode": "SBIN0001234",
+                    "status": "ACTIVE"
+                },
+                "transactions": [
+                    {
+                        "txnId": "TXN001",
+                        "type": "CREDIT",
+                        "mode": "CASH",
+                        "amount": 45000,
+                        "currentBalance": 85000,
+                        "transactionTimestamp": "2025-01-02T18:00:00+05:30",
+                        "narration": "CASH DEPOSIT - DAILY SALES",
+                        "category": "BUSINESS_INCOME"
+                    },
+                    {
+                        "txnId": "TXN002",
+                        "type": "DEBIT",
+                        "mode": "NEFT",
+                        "amount": 35000,
+                        "currentBalance": 50000,
+                        "transactionTimestamp": "2025-01-03T10:00:00+05:30",
+                        "narration": "SUPPLIER PAYMENT - WHOLESALE",
+                        "category": "BUSINESS_EXPENSE"
+                    },
+                    {
+                        "txnId": "TXN003",
+                        "type": "CREDIT",
+                        "mode": "UPI",
+                        "amount": 12000,
+                        "currentBalance": 62000,
+                        "transactionTimestamp": "2025-01-04T20:00:00+05:30",
+                        "narration": "UPI COLLECTION - CUSTOMERS",
+                        "category": "BUSINESS_INCOME"
+                    },
+                    {
+                        "txnId": "TXN004",
+                        "type": "DEBIT",
+                        "mode": "UPI",
+                        "amount": 5000,
+                        "currentBalance": 57000,
+                        "transactionTimestamp": "2025-01-05T12:00:00+05:30",
+                        "narration": "ELECTRICITY BILL - SHOP",
+                        "category": "UTILITIES"
+                    },
+                    {
+                        "txnId": "TXN005",
+                        "type": "CREDIT",
+                        "mode": "CASH",
+                        "amount": 38000,
+                        "currentBalance": 95000,
+                        "transactionTimestamp": "2025-01-06T19:00:00+05:30",
+                        "narration": "CASH DEPOSIT - WEEKEND SALES",
+                        "category": "BUSINESS_INCOME"
+                    },
+                    {
+                        "txnId": "TXN006",
+                        "type": "DEBIT",
+                        "mode": "UPI",
+                        "amount": 8000,
+                        "currentBalance": 87000,
+                        "transactionTimestamp": "2025-01-07T11:00:00+05:30",
+                        "narration": "SCHOOL FEES - SON",
+                        "category": "EDUCATION"
+                    }
+                ]
+            }
+        },
+        {
+            "fipId": "SBI-FIP",
+            "fiType": "DEPOSIT",
+            "data": {
+                "linkRefNumber": "SBI-SAV-002",
+                "maskedAccNumber": "XXXX8901",
+                "profile": {
+                    "holders": [
+                        {
+                            "name": "Ramesh Gupta",
+                            "pan": "BGHPG5678K"
+                        }
+                    ]
+                },
+                "summary": {
+                    "currentBalance": 220000,
+                    "currency": "INR",
+                    "type": "SAVINGS",
+                    "branch": "Indore - Vijay Nagar",
+                    "ifscCode": "SBIN0001234",
+                    "status": "ACTIVE"
+                },
+                "transactions": [
+                    {
+                        "txnId": "TXN001",
+                        "type": "CREDIT",
+                        "mode": "NEFT",
+                        "amount": 30000,
+                        "currentBalance": 220000,
+                        "transactionTimestamp": "2025-01-01T10:00:00+05:30",
+                        "narration": "TRANSFER FROM CURRENT ACCOUNT",
+                        "category": "SELF_TRANSFER"
+                    }
+                ]
+            }
+        },
+        {
+            "fipId": "LIC-FIP",
+            "fiType": "INSURANCE_POLICIES",
+            "data": {
+                "linkRefNumber": "INS-RAMESH-001",
+                "maskedAccNumber": "XXXX3456",
+                "profile": {
+                    "holders": [
+                        {
+                            "name": "Ramesh Gupta",
+                            "nominee": "Sunita Gupta (Wife)"
+                        }
+                    ]
+                },
+                "policies": [
+                    {
+                        "policyName": "LIC Jeevan Anand",
+                        "policyNumber": "LIC456789012",
+                        "policyType": "ENDOWMENT",
+                        "sumAssured": 1000000,
+                        "premiumAmount": 25000,
+                        "premiumFrequency": "YEARLY",
+                        "policyStartDate": "2015-04-01",
+                        "policyEndDate": "2035-04-01",
+                        "status": "ACTIVE"
+                    }
+                ]
+            }
+        }
+    ]
+}
